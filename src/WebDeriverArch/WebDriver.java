@@ -1,0 +1,14 @@
+package WebDeriverArch;
+
+public interface WebDriver {
+	
+	//Interface can not have constructors 
+	
+	public void get (String url);
+	public String getTitle();
+	public void findElement (String ele);
+	public void click(String ele);
+	public void sendKeys (String ele , String value);
+	public void quit();
+
+}

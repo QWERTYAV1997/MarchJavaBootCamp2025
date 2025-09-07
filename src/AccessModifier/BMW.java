@@ -1,0 +1,26 @@
+package AccessModifier;
+
+public class BMW extends Car {
+
+	public static void main(String[] args) {
+		
+		BMW b = new BMW();
+	    b.test();
+	    b.test1();
+	    b.test3();
+	    
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}
